@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0189-rotate-array](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0189-rotate-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -58,4 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0035-search-insert-position) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0189-rotate-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
