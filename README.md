@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0035-search-insert-position](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0189-rotate-array](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0189-rotate-array) |
 ## Hash Table
@@ -70,5 +71,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0189-rotate-array](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0189-rotate-array) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Rudranshtomar/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
